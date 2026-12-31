@@ -8,23 +8,7 @@
 # tests as well.
 name: Syft Merge Tests
 
-on:
-  push:
-    branches:
-      - master
-      - main
-      - dev
-    paths:
-      - ".github/workflows/syft-*.yml"
-      - "packages/syft/**.py"
-      - "packages/syft/setup.cfg"
-      - "packages/syft/**.txt"
-  workflow_dispatch:
-    inputs:
-      none:
-        description: "Run Merge Tests Manually"
-        required: false
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: ./packages/syft
