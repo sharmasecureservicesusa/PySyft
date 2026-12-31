@@ -1,9 +1,6 @@
 name: Syft Publish
 
-on:
-  release:
-    types: [published]
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: ./packages/syft
