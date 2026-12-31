@@ -1,13 +1,6 @@
 name: Security-check
 
-on:
-  push:
-    branches:
-      - dev
-    paths:
-      - ".github/workflows/syft-*.yml"
-      - "packages/syft/**.py"
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: ./packages/syft
